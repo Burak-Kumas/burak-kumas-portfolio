@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proje · Burak Kumaş</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Shrikhand&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=3">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="proj">
+<div class="cursor" aria-hidden="true"><span></span></div>
+<div class="wipe" aria-hidden="true"></div>
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Ana sayfa">burak<i>.</i></a>
+  <nav><a href="index.html#isler">Tüm işler</a><a class="btn" href="index.html#iletisim">Selam ver</a></nav>
+</header>
+<main id="proj"></main>
+<footer class="foot"><span>© 2026 Burak Kumaş</span><a href="index.html">Ana sayfa</a></footer>
+<script src="js/data.js?v=3"></script>
+<script>
+{
+  const slug = new URLSearchParams(location.search).get('p');
+  const i = Math.max(0, PROJECTS.findIndex(p => p.slug === slug)), p = PROJECTS[i], next = PROJECTS[(i + 1) % PROJECTS.length];
+  document.title = `${p.title} · Burak Kumaş`;
+  document.body.style.setProperty('--pbg', p.bg); document.body.style.setProperty('--pink', p.ink);
+  document.getElementById('proj').innerHTML = `
+    <section class="proj-hero">
+      <h1 class="page-title">${p.title}</h1>
+      <div class="proj-meta"><span><b>Yıl</b>${p.year}</span><span><b>Ne yaptım</b>${p.tags.join(', ')}</span><span><b>Durum</b>Örnek proje</span></div>
+      <figure class="proj-img"><img src="img/${p.slug}.webp" alt="${p.title} örnek görseli" width="1200" height="900"></figure>
+    </section>
+    <section class="proj-body">
+      <p class="lede">${p.summary}</p>
+      <h2>Sorun</h2><p>Bu bölüm yer tutucudur. Müşterinin başlangıçtaki durumu ve çözülmesi gereken sorun burada anlatılacak.</p>
+      <h2>Ne yaptım</h2><p>Bu bölüm yer tutucudur. Tasarım, yazılım ve pazarlama tarafında atılan adımlar burada yer alacak.</p>
+      <h2>Sonuç</h2><p>Bu bölüm yer tutucudur. Gerçek ve doğrulanmış sonuçlar eklenecek.</p>
+    </section>
+    <a class="next" href="proje.html?p=${next.slug}" data-l="Sıradaki"><span>Sıradaki iş</span><b>${next.title}</b></a>`;
+}
+</script>
+<script src="js/site.js?v=3"></script>
+</body>
+</html>
