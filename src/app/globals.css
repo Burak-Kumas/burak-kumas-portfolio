@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #050606;
+  --color-panel: #0e0f10;
+  --color-line: rgb(255 255 255 / 0.09);
+  --color-fg: #edede9;
+  --color-mute: #8b8d8f;
+  --color-lime: #c8f03c;
+  --font-sans: var(--font-grotesk), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html { background: var(--color-ink); color-scheme: dark; scrollbar-color: #2a2c2e var(--color-ink); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { color: var(--color-fg); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+::selection { background: var(--color-lime); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-lime); outline-offset: 4px; border-radius: 4px; }
+
+@keyframes scan { from { transform: translateY(-10vh); } to { transform: translateY(110vh); } }
