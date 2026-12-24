@@ -26,7 +26,9 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
+          # Alan adına geçince: PAGES_BASE_PATH "", SITE_URL https://burakkumas.com ve public/CNAME
           PAGES_BASE_PATH: /burak-kumas-portfolio
+          SITE_URL: https://burak-kumas.github.io
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out

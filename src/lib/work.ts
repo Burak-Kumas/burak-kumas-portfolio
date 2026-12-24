@@ -89,10 +89,52 @@ export const WORKS: Work[] = [
     desc: "Shivary’nin yeni dijital platformu, modern mücevher estetiğini güçlü UX ve akıcı hikâye anlatımıyla çevrimiçi alanda daha etkili şekilde öne çıkarıyor." }
 ];
 
+// Çalışma kapsamı: contextroot.com/tr/projeler/<slug> sayfalarındaki etiketler (23.12.2026).
+export const SCOPE: Record<string, string> = {
+  "noromed": "Web tasarım · UI/UX · İçerik stratejisi",
+  "guven": "Web tasarım · UI/UX · İçerik stratejisi",
+  "garage-game": "Web tasarım · UI/UX · İçerik stratejisi",
+  "hammurbey": "Web tasarım · UI/UX · İçerik stratejisi",
+  "genital-longevity": "Web tasarım · UI/UX · İçerik stratejisi",
+  "parla-tuz": "Web tasarım · UI/UX · İçerik stratejisi",
+  "tivi13": "Web tasarım · UI/UX · İçerik stratejisi",
+  "ahu-tuz": "Web tasarım · UI/UX · İçerik stratejisi",
+  "melda": "Web tasarım · UI/UX · İçerik stratejisi",
+  "star-dance": "Web tasarım · UI/UX · İçerik stratejisi",
+  "efsun-natural": "Web tasarım · UI/UX · İçerik stratejisi · E-ticaret · Performans pazarlaması",
+  "misoba": "Web tasarım · UI/UX · İçerik stratejisi",
+  "emarkable": "UI/UX · İçerik stratejisi · Marka kimliği",
+  "ptfolder": "Web tasarım · UI/UX · Mobil uygulama",
+  "gira-offical": "Web tasarım · UI/UX · E-ticaret",
+  "vipulse": "Web tasarım · UI/UX · İçerik stratejisi",
+  "som-interior": "Web tasarım · UI/UX · Performans pazarlaması",
+  "cankut-kalyoncu": "Web tasarım · UI/UX",
+  "q-zen-house": "Web tasarım · UI/UX · İçerik stratejisi",
+  "fatih-kiral": "Web tasarım · UI/UX · İçerik stratejisi",
+  "kojo-hospitality": "Web tasarım · UI/UX",
+  "gt-tasarim": "Web tasarım · UI/UX",
+  "nzr-group": "Web tasarım · UI/UX · İçerik stratejisi",
+  "adana-il-siniri": "Web tasarım · UI/UX · İçerik stratejisi",
+  "eppy-pilates": "Web tasarım · UI/UX · İçerik stratejisi",
+  "glute3m": "Web tasarım · UI/UX · İçerik stratejisi",
+  "atak-muhendislik": "Web tasarım · UI/UX · İçerik stratejisi",
+  "marti-concept": "Web tasarım · UI/UX · İçerik stratejisi · E-ticaret",
+  "burca-danismanlik": "Web tasarım · UI/UX · İçerik stratejisi · E-ticaret",
+  "elkamak": "Web tasarım · UI/UX · İçerik stratejisi",
+  "tasci-law": "Web tasarım · UI/UX · İçerik stratejisi",
+  "tsafly": "Web tasarım · UI/UX · İçerik stratejisi",
+  "hakan-makine": "Web tasarım · UI/UX · İçerik stratejisi · E-ticaret",
+  "kraftbau": "Web tasarım · UI/UX · İçerik stratejisi",
+  "noire-studio": "Web tasarım · UI/UX",
+  "shivary-gold": "Web tasarım · UI/UX · İçerik stratejisi · Performans pazarlaması",
+};
+
+
 export const FEATURED = ["noromed", "guven", "genital-longevity", "vipulse", "hammurbey", "garage-game", "efsun-natural", "ptfolder"];
 export const caseUrl = (slug: string) => `https://contextroot.com/tr/projeler/${slug}`;
 export const MAIL = "info@burakkumas.com";
 export const CONTACT_URL = `mailto:${MAIL}`;
+export const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "";
 export const asset = (p: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${p}`;
 
 export const DETAILS: Record<string, Detail> = {
